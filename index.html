@@ -17,6 +17,12 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true">
+      <div class="cursor-dot"></div>
+      <div class="cursor-ring"></div>
+    </div>
+
     <header class="site-header">
       <a class="brand" href="#top">
         <span class="brand-mark">DM</span>
@@ -42,22 +48,40 @@
       <section class="hero">
         <div class="hero-inner">
           <p class="eyebrow">Portfolio — 2026</p>
-          <h1 class="display">
-            Durva<br /><em>Mukherjee.</em>
+          <h1 class="display" data-split>
+            <span>Durva</span><br /><em><span>Mukherjee.</span></em>
           </h1>
           <p class="lede">
             Digital Strategist &amp; Founder — shaping brands at the
             intersection of narrative, design, and culture.
           </p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#work">View selected work</a>
-            <a class="btn btn-ghost" href="#contact">Work with me</a>
+            <a class="btn btn-primary magnetic" href="#work">View selected work</a>
+            <a class="btn btn-ghost magnetic" href="#contact">Work with me</a>
           </div>
         </div>
         <div class="hero-meta">
           <span>Based in India</span>
           <span class="dot"></span>
           <span>Working globally</span>
+        </div>
+      </section>
+
+      <!-- MARQUEE TICKER -->
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Brand Strategy</span><span class="m-dot">✦</span>
+          <span>Creative Direction</span><span class="m-dot">✦</span>
+          <span>Digital Storytelling</span><span class="m-dot">✦</span>
+          <span>Founder Advisory</span><span class="m-dot">✦</span>
+          <span>Editorial Identity</span><span class="m-dot">✦</span>
+          <span>Content Systems</span><span class="m-dot">✦</span>
+          <span>Brand Strategy</span><span class="m-dot">✦</span>
+          <span>Creative Direction</span><span class="m-dot">✦</span>
+          <span>Digital Storytelling</span><span class="m-dot">✦</span>
+          <span>Founder Advisory</span><span class="m-dot">✦</span>
+          <span>Editorial Identity</span><span class="m-dot">✦</span>
+          <span>Content Systems</span><span class="m-dot">✦</span>
         </div>
       </section>
 
@@ -92,15 +116,15 @@
             </p>
             <ul class="about-stats">
               <li>
-                <span class="stat-num">XX+</span>
+                <span class="stat-num" data-count="40" data-suffix="+">0</span>
                 <span class="stat-label">Brands shaped</span>
               </li>
               <li>
-                <span class="stat-num">XX</span>
+                <span class="stat-num" data-count="25">0</span>
                 <span class="stat-label">Founders advised</span>
               </li>
               <li>
-                <span class="stat-num">XX</span>
+                <span class="stat-num" data-count="60" data-suffix="+">0</span>
                 <span class="stat-label">Campaigns led</span>
               </li>
             </ul>
@@ -162,7 +186,7 @@
         </div>
         <div class="work-list">
           <article class="work-item">
-            <div class="work-visual" aria-hidden="true">
+            <div class="work-visual" data-tilt aria-hidden="true">
               <span>Project 01</span>
             </div>
             <div class="work-body">
@@ -177,7 +201,7 @@
           </article>
 
           <article class="work-item reverse">
-            <div class="work-visual alt" aria-hidden="true">
+            <div class="work-visual alt" data-tilt aria-hidden="true">
               <span>Project 02</span>
             </div>
             <div class="work-body">
@@ -192,7 +216,7 @@
           </article>
 
           <article class="work-item">
-            <div class="work-visual" aria-hidden="true">
+            <div class="work-visual" data-tilt aria-hidden="true">
               <span>Project 03</span>
             </div>
             <div class="work-body">
@@ -261,7 +285,7 @@
             For collaborations, advisory, and considered briefs — I'd love to
             hear from you.
           </p>
-          <a class="btn btn-primary lg" href="mailto:hello@durvamukherjee.com"
+          <a class="btn btn-primary lg magnetic" href="mailto:hello@durvamukherjee.com"
             >hello@durvamukherjee.com</a
           >
           <ul class="socials">
